@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Some Music Links
+title: Music
 permalink: /musik/
 ---
 
